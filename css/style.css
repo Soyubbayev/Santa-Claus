@@ -1,0 +1,90 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.sonic{
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #AC474B;
+}
+.box{
+  width: 500px;
+  height: 500px;
+  position: relative;
+}
+.hat{
+  width: 70px;
+  height: 30px;
+  position: absolute;
+}
+.one{
+   top: 20px;
+    right: 210px;
+    background-color: #0E1F2B;
+}
+.hat__two{
+  width: 70px;
+  height: 20px;
+  background-color: #FFFFFF;
+  position: absolute;
+  top: 50px;
+  right: 210px;
+}
+.three{
+  background-color: #0E1F2B;
+  top: 70px;
+  right: 210px;
+}
+.hat__brim{
+  width: 100px;
+  height: 10px;
+  position: absolute;
+  background-color: #0E1F2B;
+  top: 90px;
+  left: 205px;
+  z-index: 1;
+}
+.head{
+  width: 100px;
+  height: 80px;
+  border-radius: 50px 50px 10px 10px;
+  background-color: #FFFFFF;
+  position: absolute;
+  top: 90px;
+  left: 205px;
+}
+.eyes{
+  display: flex;
+  gap: 20px;
+  position: absolute;
+  top: 120px;
+  right: 220px;
+}
+.eye{
+  width: 15px;
+  height: 15px;
+  background-color: #0E1F2B;
+  border-radius: 50%;
+}
+.neck{
+  width: 100px;
+  height: 15px;
+  position: absolute;
+  background-color: #FFA63F;
+  border-radius: 20px;
+  top: 175px;
+  right: 195px;
+}
+.body{
+  width: 170px;
+  height: 150px;
+  background-color: #FFFFFF;
+  border-radius: 70px 70px 100px 100px;
+  position: absolute;
+  top: 195px;
+  right: 160px;
+}
